@@ -1,0 +1,143 @@
+[[project]]
+name = "QuiddlerCounter"
+desc = "A game tool to help keep score during a game of Quiddler."
+tags = ["game", "tool"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/QuiddlerCounter/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/QuiddlerCounter" },
+]
+
+[[project]]
+name = "minesweeper"
+desc = "A browser version of the classic Minesweeper game."
+tags = ["game"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/minesweeper/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/minesweeper" },
+]
+
+[[project]]
+name = "Yahtzee"
+desc = "A browser version of Yahtzee, with a scorecard and five dice."
+tags = ["game"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/Yahtzee/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/Yahtzee" },
+]
+
+[[project]]
+name = "Timeline"
+desc = "An interactive historical timeline."
+tags = ["incomplete"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/Timeline/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/Timeline" },
+]
+
+[[project]]
+name = "test_it"
+desc = "Quickly and easily test your JavaScript in the browser."
+tags = ["testing", "javascript"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/test_it/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/test_it" },
+]
+
+[[project]]
+name = "react-location-hook"
+desc = "A React hook for reading and updating browser history and location."
+tags = ["react", "library"]
+links = [
+  { name = "npm", url = "https://www.npmjs.com/package/react-location-hook" },
+  { name = "demo", url = "https://www.douglas-meyer.name/react-location-hook/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/react-location-hook" },
+]
+
+[[project]]
+name = "PictionaryTelephone"
+desc = "Pictionary meets telephone: draw, pass, and guess in the browser."
+tags = ["game", "elm", "incomplete"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/PictionaryTelephone/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/PictionaryTelephone" },
+]
+
+[[project]]
+name = "Sheetwork"
+desc = "A small project-tracking web app."
+tags = ["broken", "tool"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/Sheetwork/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/Sheetwork" },
+]
+
+[[project]]
+name = "CuratedHistory"
+desc = "An archive of my curated browsing history."
+tags = ["archive"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/CuratedHistory/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/CuratedHistory" },
+]
+
+[[project]]
+name = "BuildJS"
+desc = "Examples of build files for web projects."
+tags = ["incomplete", "tooling"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/BuildJS/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/BuildJS" },
+]
+
+# [[project]]
+# name = "HotPlateElm"
+# desc = "An implementation of the Hot Plate problem in Elm."
+# tags = ["simulation", "elm"]
+# links = [
+#   { name = "demo", url = "https://www.douglas-meyer.name/HotPlateElm/" },
+#   { name = "source", url = "https://github.com/DouglasMeyer/HotPlateElm" },
+# ]
+
+# [[project]]
+# name = "ElmAgario"
+# desc = "A work-in-progress agar.io clone written in Elm."
+# tags = ["game", "elm"]
+# links = [
+#   { name = "demo", url = "https://www.douglas-meyer.name/ElmAgario/" },
+#   { name = "source", url = "https://github.com/DouglasMeyer/ElmAgario" },
+# ]
+
+# [[project]]
+# name = "BaseBuilding"
+# desc = "A dungeon crawler built while working through Quill18's Unity tutorial series."
+# tags = ["game", "unity", "tutorial"]
+# links = [
+#   { name = "demo", url = "https://www.douglas-meyer.name/BaseBuilding/" },
+#   { name = "source", url = "https://github.com/DouglasMeyer/BaseBuilding" },
+# ]
+
+# [[project]]
+# name = "YoutubeShows"
+# desc = "Never miss a video released from your YouTube subscriptions."
+# tags = ["youtube", "elm"]
+# links = [
+#   { name = "demo", url = "https://www.douglas-meyer.name/YoutubeShows/" },
+#   { name = "source", url = "https://github.com/DouglasMeyer/YoutubeShows" },
+# ]
+
+[[project]]
+name = "MediaShoutScriptToText"
+desc = "Converts a MediaShout script (.ssc) into a print-friendly page."
+tags = ["tool"]
+links = [
+  { name = "demo", url = "https://www.douglas-meyer.name/MediaShoutScriptToText/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/MediaShoutScriptToText" },
+]
+
+# [[project]]
+# name = "WebLive"
+# desc = "A live editor that persists changes to GitHub. The demo branch is currently returning a 404."
+# tags = ["editor", "github"]
+# links = [
+#   { name = "source", url = "https://github.com/DouglasMeyer/WebLive" },
+# ]

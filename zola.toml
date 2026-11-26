@@ -28,6 +28,7 @@ header_menu_name = "main"
 [extra.menus]
 main = [
   { url = "@base/", name = "Blog" },
+  { url = "@base/projects/", name = "Projects" },
   { url = "@base/resume/", name = "Resume" },
 ]
 
