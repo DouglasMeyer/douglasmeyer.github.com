@@ -23,6 +23,13 @@ theme = "catppuccin-mocha"
 
 [extra]
 # Put all your custom variables here
+header_menu_name = "main"
+
+[extra.menus]
+main = [
+  { url = "@base/", name = "Blog" },
+  { url = "@base/resume/", name = "Resume" },
+]
 
 [extra.footer]
 #copyright = "&copy;&nbsp;$YEAR Your Name &vert; [CC BY-SA 4.0]($LICENSE_URL)"
