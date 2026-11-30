@@ -373,6 +373,13 @@ a[href^="https://github.com"]:before
   article[subject]::before {
     content: "";
   }
+  .date .year {
+    display: none;
+  }
+  .date::after {
+    content: attr(title);
+    font-size: 1.2rem;
+  }
 }
 a[href^="https://github.com"]
 {
