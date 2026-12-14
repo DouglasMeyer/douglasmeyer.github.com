@@ -3,7 +3,7 @@ name = "QuiddlerCounter"
 desc = "A game tool to help keep score during a game of Quiddler."
 tags = ["game", "tool"]
 links = [
-  { name = "demo", url = "https://www.douglas-meyer.name/QuiddlerCounter/" },
+  { name = "link to tool", url = "https://www.douglas-meyer.name/QuiddlerCounter/" },
   { name = "source", url = "https://github.com/DouglasMeyer/QuiddlerCounter" },
 ]
 
@@ -12,8 +12,17 @@ name = "minesweeper"
 desc = "A browser version of the classic Minesweeper game."
 tags = ["game"]
 links = [
-  { name = "demo", url = "https://www.douglas-meyer.name/minesweeper/" },
+  { name = "link to game", url = "https://www.douglas-meyer.name/minesweeper/" },
   { name = "source", url = "https://github.com/DouglasMeyer/minesweeper" },
+]
+
+[[project]]
+name = "pi-calculator-webgpu-webasm"
+desc = "A quick project to get more familiar with WebGPU/WebGL and web assembly through rust"
+tags = ["demo"]
+links = [
+  { name = "link to demo", url = "https://www.douglas-meyer.name/pi-calculator-webgpu-webasm/" },
+  { name = "source", url = "https://github.com/DouglasMeyer/pi-calculator-webgpu-webasm" },
 ]
 
 [[project]]
@@ -21,7 +30,7 @@ name = "Yahtzee"
 desc = "A browser version of Yahtzee, with a scorecard and five dice."
 tags = ["game"]
 links = [
-  { name = "demo", url = "https://www.douglas-meyer.name/Yahtzee/" },
+  { name = "link to game", url = "https://www.douglas-meyer.name/Yahtzee/" },
   { name = "source", url = "https://github.com/DouglasMeyer/Yahtzee" },
 ]
 
@@ -39,7 +48,7 @@ name = "test_it"
 desc = "Quickly and easily test your JavaScript in the browser."
 tags = ["testing", "javascript"]
 links = [
-  { name = "demo", url = "https://www.douglas-meyer.name/test_it/" },
+  { name = "demo of tests", url = "https://www.douglas-meyer.name/test_it/" },
   { name = "source", url = "https://github.com/DouglasMeyer/test_it" },
 ]
 
@@ -58,7 +67,7 @@ name = "PictionaryTelephone"
 desc = "Pictionary meets telephone: draw, pass, and guess in the browser."
 tags = ["game", "elm", "incomplete"]
 links = [
-  { name = "demo", url = "https://www.douglas-meyer.name/PictionaryTelephone/" },
+  { name = "link to game", url = "https://www.douglas-meyer.name/PictionaryTelephone/" },
   { name = "source", url = "https://github.com/DouglasMeyer/PictionaryTelephone" },
 ]
 
