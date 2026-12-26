@@ -172,9 +172,7 @@ table {
 }
 /* Layout/Positioning */
 @charset "UTF-8";
-article,
-h1,
-h2 {
+article {
   position: relative;
 }
 @font-face {
